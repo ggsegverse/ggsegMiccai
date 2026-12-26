@@ -48,22 +48,21 @@ miccai_subcortical()
 #> Type: subcortical
 #> Regions: 14
 #> Hemispheres: right, left, NA
-#> Views: axial_1, axial_2, axial_3, axial_4, coronal_1, coronal_2, coronal_3,
-#> sagittal
+#> Views: axial_1, coronal_3, sagittal_left
 #> Palette: ✔
 #> Rendering: ✔ ggseg
 #> ✔ ggseg3d (meshes)
 #> ────────────────────────────────────────────────────────────────────────────────
-#>     hemi              region                     label
-#> 1  right      accumbens area      Right_Accumbens_Area
-#> 2   left      accumbens area       Left_Accumbens_Area
-#> 3  right            amygdala            Right_Amygdala
-#> 4   left            amygdala             Left_Amygdala
-#> 5   <NA>          brain stem                Brain_Stem
-#> 6  right             caudate             Right_Caudate
-#> 7   left             caudate              Left_Caudate
-#> 8  right cerebellum exterior Right_Cerebellum_Exterior
-#> 9   left cerebellum exterior  Left_Cerebellum_Exterior
-#> 10 right         hippocampus         Right_Hippocampus
+#>     hemi              region                     label             display
+#> 1  right      accumbens area      Right_Accumbens_Area      Accumbens_Area
+#> 2   left      accumbens area       Left_Accumbens_Area      Accumbens_Area
+#> 3  right            amygdala            Right_Amygdala            Amygdala
+#> 4   left            amygdala             Left_Amygdala            Amygdala
+#> 5   <NA>          brain stem                Brain_Stem          Brain_Stem
+#> 6  right             caudate             Right_Caudate             Caudate
+#> 7   left             caudate              Left_Caudate             Caudate
+#> 8  right cerebellum exterior Right_Cerebellum_Exterior Cerebellum_Exterior
+#> 9   left cerebellum exterior  Left_Cerebellum_Exterior Cerebellum_Exterior
+#> 10 right         hippocampus         Right_Hippocampus         Hippocampus
 #> ... with 14 more rows
 ```
