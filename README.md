@@ -11,7 +11,7 @@
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-MICCAI 2012 Multi-Atlas Labeling brain atlas for the ggseg ecosystem:
+MICCAI 2012 Multi-Atlas Labeling brain atlas for the ggsegverse:
 the maximum probability tissue labels distributed with SPM12, split into
 a cortical atlas (`miccai_cortical()`) and a subcortical atlas
 (`miccai_subcortical()`).
