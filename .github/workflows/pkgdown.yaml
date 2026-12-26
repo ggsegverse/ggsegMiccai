@@ -18,6 +18,7 @@ jobs:
   pkgdown:
     uses: ggsegverse/.github/.github/workflows/pkgdown.yaml@main
     with:
+      extra-repositories: https://ggsegverse.r-universe.dev
       # ggseg.docs supplies the shared pkgdown template, declared in
       # DESCRIPTION as Config/Needs/website.
       extra-packages: |

@@ -7,7 +7,7 @@
   "codeRepository": "https://github.com/ggsegverse/ggsegMiccai",
   "issueTracker": "https://github.com/ggsegverse/ggsegMiccai/issues",
   "license": "https://spdx.org/licenses/CC-BY-NC-4.0",
-  "version": "1.0.0.9000",
+  "version": "1.0.0",
   "programmingLanguage": {
     "@type": "ComputerLanguage",
     "name": "R",
@@ -136,11 +136,11 @@
         "name": "Comprehensive R Archive Network (CRAN)",
         "url": "https://cran.r-project.org"
       },
-      "sameAs": "https://github.com/ggsegverse/ggseg.formats"
+      "sameAs": "https://CRAN.R-project.org/package=ggseg.formats"
     },
     "SystemRequirements": null
   },
-  "fileSize": "1223.491KB",
+  "fileSize": "1499.654KB",
   "releaseNotes": "https://github.com/ggsegverse/ggsegMiccai/blob/main/NEWS.md",
   "readme": "https://github.com/ggsegverse/ggsegMiccai/blob/main/README.md",
   "contIntegration": "https://github.com/ggsegverse/ggsegMiccai/actions/workflows/R-CMD-check.yaml",

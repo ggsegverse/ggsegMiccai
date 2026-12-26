@@ -12,3 +12,6 @@ permissions: read-all
 jobs:
   R-CMD-check:
     uses: ggsegverse/.github/.github/workflows/R-CMD-check.yaml@main
+    with:
+      # The ggseg.formats/ggseg/ggseg3d floors name versions newer than CRAN's.
+      extra-repositories: https://ggsegverse.r-universe.dev
