@@ -1,8 +1,8 @@
 # ggsegMiccai
 
-MICCAI 2012 Multi-Atlas Labeling brain atlas for the ggseg ecosystem:
-the maximum probability tissue labels distributed with SPM12, split into
-a cortical atlas
+MICCAI 2012 Multi-Atlas Labeling brain atlas for the ggsegverse: the
+maximum probability tissue labels distributed with SPM12, split into a
+cortical atlas
 ([`miccai_cortical()`](https://ggsegverse.github.io/ggsegMiccai/reference/miccai_cortical.md))
 and a subcortical atlas
 ([`miccai_subcortical()`](https://ggsegverse.github.io/ggsegMiccai/reference/miccai_subcortical.md)).
