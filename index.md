@@ -63,6 +63,7 @@ pak::pak("ggsegverse/ggsegMiccai")
 ``` r
 
 library(ggsegMiccai)
+library(ggseg.formats)
 
 plot(miccai_cortical())
 ```
