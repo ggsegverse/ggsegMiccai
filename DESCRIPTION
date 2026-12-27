@@ -29,7 +29,8 @@ Suggests:
     vdiffr
 Remotes:
     ggsegverse/ggseg,
-    ggsegverse/ggseg.formats
+    ggsegverse/ggseg.formats,
+    ggsegverse/ggseg3d
 URL: https://github.com/ggsegverse/ggsegMiccai
 BugReports: https://github.com/ggsegverse/ggsegMiccai/issues
 Roxygen: list(markdown = TRUE)
