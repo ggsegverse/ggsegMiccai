@@ -12,12 +12,12 @@ Source:
 
 Mowinckel A (2026). *ggsegMiccai: MICCAI 2012 Multi-Atlas Labeling Brain
 Atlas for the 'ggseg' Ecosystem*. R package version 2.0.1,
-<https://github.com/ggsegverse/ggsegMiccai>.
+<https://ggsegverse.github.io/ggsegMiccai/>.
 
     @Manual{,
       title = {ggsegMiccai: MICCAI 2012 Multi-Atlas Labeling Brain Atlas for the 'ggseg' Ecosystem},
       author = {Athanasia Mo Mowinckel},
       year = {2026},
       note = {R package version 2.0.1},
-      url = {https://github.com/ggsegverse/ggsegMiccai},
+      url = {https://ggsegverse.github.io/ggsegMiccai/},
     }
