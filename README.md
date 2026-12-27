@@ -11,9 +11,9 @@
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-MICCAI 2012 Multi-Atlas Labeling brain atlas for the ggsegverse:
-the maximum probability tissue labels distributed with SPM12, split into
-a cortical atlas (`miccai_cortical()`) and a subcortical atlas
+MICCAI 2012 Multi-Atlas Labeling brain atlas for the ggsegverse: the
+maximum probability tissue labels distributed with SPM12, split into a
+cortical atlas (`miccai_cortical()`) and a subcortical atlas
 (`miccai_subcortical()`).
 
 ## Data licence
@@ -69,6 +69,7 @@ pak::pak("ggsegverse/ggsegMiccai")
 
 ``` r
 library(ggsegMiccai)
+library(ggseg.formats)
 
 plot(miccai_cortical())
 ```
