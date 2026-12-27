@@ -31,7 +31,7 @@ Remotes:
     ggsegverse/ggseg,
     ggsegverse/ggseg.formats,
     ggsegverse/ggseg3d
-URL: https://github.com/ggsegverse/ggsegMiccai
+URL: https://ggsegverse.github.io/ggsegMiccai/, https://github.com/ggsegverse/ggsegMiccai
 BugReports: https://github.com/ggsegverse/ggsegMiccai/issues
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.3
