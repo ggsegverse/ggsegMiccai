@@ -1,3 +1,7 @@
+# ggsegMiccai 2.0.2
+
+- The package describes itself as part of the ggsegverse
+
 # ggsegMiccai 2.0.1
 
 - The package describes itself as part of the ggsegverse
