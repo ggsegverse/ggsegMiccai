@@ -84,10 +84,10 @@ vermis_regions <- c(
     function(region) unname(vermis_regions[region])
   ) |>
   atlas_region_rename("^ventral dc$", "ventral DC") |>
-  atlas_simplify(keep = 0.5, labels = ggseg.formats::context()) |>
+  atlas_simplify(keep = 0.5, pattern = ggseg.formats::context()) |>
   atlas_smooth(
     smoothness = 0.35,
-    labels = ggseg.formats::context(),
+    pattern = ggseg.formats::context(),
     method = "chaikin"
   ) |>
   atlas_simplify(keep = 0.3, exclude = ggseg.formats::context()) |>
